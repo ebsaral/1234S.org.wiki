@@ -1,3 +1,0 @@
-# Logical Spirituality
-## English
-## Turkish
